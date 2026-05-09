@@ -1,0 +1,14 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Transform: 'AWS::Serverless-2016-10-31'
+Description: CloudWatch Alarm to Slack Notification
+
+Resources:
+  SlackNotifierFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      Handler: lambda_function.lambda_handler
+      Runtime: python3.11
+      CodeUri: ./lambda-cloudwatcher-v0.0.4.zip
+      Environment:
+        Variables:
+          SLACK_WEBHOOK_URL: "REDACTED-set-via-deploy-parameter"

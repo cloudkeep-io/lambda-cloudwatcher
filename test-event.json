@@ -1,0 +1,19 @@
+{
+  "version": "0",
+  "id": "89d1a02d-5ec7-412e-82f5-13505f849b41",
+  "detail-type": "CloudWatch Alarm State Change",
+  "source": "aws.cloudwatch",
+  "account": "123456789012",
+  "time": "2022-10-13T20:53:04Z",
+  "region": "us-west-1",
+  "resources": [
+    "arn:aws:cloudwatch:us-west-1:123456789012:alarm:ExampleAlarmName"
+  ],
+  "detail": {
+    "alarmName": "ExampleAlarmName",
+    "newState": {
+      "value": "ALARM",
+      "reason": "Threshold Crossed..."
+    }
+  }
+}
